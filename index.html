@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f6">
+    <title>Rapunzel — A Little World for Elena</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Floating background -->
+<div class="background-glow"></div>
+<div class="petals" id="petals"></div>
+
+<!-- Welcome screen -->
+<div class="welcome-screen" id="welcome">
+    <div class="welcome-stars">✦　✧　✦</div>
+    <p class="small-label">A SPECIAL WORLD FOR</p>
+    <h1>Elena</h1>
+    <p class="welcome-subtitle">A little fairytale made just for you.</p>
+    <button class="main-button" id="enterBtn">
+        Open Your World <span>♡</span>
+    </button>
+    <p class="welcome-bottom">Made with love, just for you</p>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <a href="#home" class="logo">E<span>♡</span></a>
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#little">Little Elena</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#story">Our Story</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#letter">Letter</a>
+        <a href="#music">Music</a>
+        <a href="#wishes">Wishes</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+</nav>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+        <div class="hero-sky" aria-hidden="true">
+            <span class="hero-orb orb-a"></span><span class="hero-orb orb-b"></span>
+            <span class="hero-moon">☾</span><span class="hero-stars">✧ ✦ ✧</span>
+        </div>
+
+        <div class="hero-content reveal">
+            <p class="eyebrow">WELCOME TO YOUR LITTLE UNIVERSE</p>
+            <h1>A Fairytale<br><span>Called Elena</span></h1>
+            <p class="hero-quote">
+                Every princess deserves her own magical world.
+            </p>
+            <a href="#little" class="main-button explore-button">
+                Explore My World ↓
+            </a>
+        </div>
+
+        <div class="hero-decoration decoration-one">✧</div>
+        <div class="hero-decoration decoration-two">♡</div>
+        <div class="hero-decoration decoration-three">✦</div>
+        <div class="hero-bottom">SCROLL TO DISCOVER</div>
+    </section>
+
+    <!-- LITTLE RAPUNZEL -->
+    <section class="section little-section" id="little">
+        <div class="section-heading reveal">
+            <p class="eyebrow">CHAPTER 01</p>
+            <h2>Little <span>Rapunzel</span></h2>
+            <p>Every beautiful story has a beginning.</p>
+        </div>
+
+        <div class="little-content">
+            <div class="polaroid floating reveal">
+                <img src="assets/images/elena-childhood.jpeg"
+                     alt="Elena childhood photo">
+                <p>Little Elena ♡</p>
+            </div>
+
+            <div class="little-text reveal">
+                <span class="tiny-heart">♡</span>
+                <h3>Once upon a time...</h3>
+                <p>
+                    دختر قشنگم...
+                    تو در ۴ مهر ۱۳۸۹ به دنیا اومدی روزی که قصه زندگی تو شروع شد.
+                    اون دختر کوچولوی توی عکس شاید هنوز نمی‌دونست چه رؤیاهایی
+                    در انتظارشه و قراره چه خاطرات قشنگی بسازه.
+                    امیدوارم همیشه دنیات پر از آرامش لبخند و اتفاق‌های زیبا باشه.
+                    این فقط یک عکس قدیمی نیست این شروع داستان راپونزل منه. ♡
+                </p>
+                <div class="birthday">✧ 4 Mehr 1389 ✧</div>
+                <p class="english-caption">
+                    Before she became Rapunzel, she was little Elena...
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+        <div class="section-heading reveal">
+            <p class="eyebrow">CHAPTER 02</p>
+            <h2>Her <span>Gallery</span></h2>
+            <p>A collection of beautiful moments.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="flip-card reveal">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <img src="assets/images/elena-01.jpeg" alt="Elena photo one">
+                        <span>01</span>
+                    </div>
+                    <div class="flip-back">
+                        <span>♡</span>
+                        <p>Some moments deserve to stay forever.</p>
+                        <small>بعضی لحظه‌ها ماندنی‌اند.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card reveal">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <img src="assets/images/elena-02.jpeg" alt="Elena photo two">
+                        <span>02</span>
+                    </div>
+                    <div class="flip-back">
+                        <span>✧</span>
+                        <p>Your world has its own kind of magic.</p>
+                        <small>دنیای تو جادوی خودش رو داره.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card reveal">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <img src="assets/images/elena-03.jpeg" alt="Elena photo three">
+                        <span>03</span>
+                    </div>
+                    <div class="flip-back">
+                        <span>♡</span>
+                        <p>A little picture, a thousand feelings.</p>
+                        <small>یک عکس کوچک، هزار حس قشنگ.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card reveal">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <img src="assets/images/elena-04.jpeg" alt="Elena photo four">
+                        <span>04</span>
+                    </div>
+                    <div class="flip-back">
+                        <span>✦</span>
+                        <p>One of my favorite pages in this story.</p>
+                        <small>یکی از قشنگ‌ترین صفحه‌های این داستان.</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <p class="gallery-hint">Tap a picture to discover its other side ♡</p>
+    </section>
+
+    <!-- OUR STORY -->
+    <section class="section story-section" id="story">
+        <div class="section-heading reveal">
+            <p class="eyebrow">CHAPTER 03</p>
+            <h2>Our <span>Story</span></h2>
+            <p>It all started with a simple hello.</p>
+        </div>
+
+        <div class="story-list">
+
+            <article class="story-card reveal">
+                <div class="story-number">01</div>
+                <div>
+                    <span class="story-date">12 OCTOBER 2026</span>
+                    <h3>The Beginning of Us</h3>
+                    <p>
+                        یه روز، از طریق یکی از دوستام در مدرسه با النا آشنا شدم.
+                        اون دوستم النا رو می‌شناخت و وقتی فهمید که من از النا
+                        خوشم اومده، فرصتی شد تا با هم آشنا بشیم.
+                        شاید شروع قصه‌مون خیلی ساده بود، اما همون آشنایی ساده،
+                        کم‌کم به یکی از قشنگ‌ترین اتفاق‌های زندگی من تبدیل شد.
+                        از همون‌جا داستان ما شروع شد؛ داستانی که توی اون،
+                        النا تبدیل شد به دختر خاص زندگی من. ♡
+                    </p>
+                </div>
+            </article>
+
+            <article class="story-card reveal">
+                <div class="story-number">02</div>
+                <div>
+                    <span class="story-date">OUR FIRST CONVERSATIONS</span>
+                    <h3>Getting To Know You</h3>
+                    <p>
+                        اولین صحبت‌هامون با سؤال‌های ساده‌ای شروع شد؛
+                        از علایق و سلیقه‌هامون گرفته تا چیزهایی که دوست داشتیم
+                        و دوست نداشتیم. شاید حرف‌هامون در ابتدا معمولی به نظر
+                        می‌رسیدن، اما همین گفت‌وگوهای ساده فرصتی شدن تا بیشتر
+                        همدیگه رو بشناسیم و کم‌کم به دنیای هم راه پیدا کنیم.
+                    </p>
+                </div>
+            </article>
+
+            <article class="story-card reveal">
+                <div class="story-number">03</div>
+                <div>
+                    <span class="story-date">WHAT MAKES YOU SPECIAL</span>
+                    <h3>Everything About You</h3>
+                    <p>
+                        چیزی که النا رو برای من متفاوت می‌کرد، فقط یک ویژگی
+                        خاص نبود؛ انگار همه‌چیزش برام دوست‌داشتنی بود.
+                        از اخلاق و شخصیتش گرفته تا طرز فکرش و نگاه متفاوتی
+                        که به اتفاقات و آدم‌های اطرافش داشت.
+                        هرچی بیشتر می‌شناختمش، بیشتر متوجه می‌شدم که با آدمی
+                        روبه‌رو شدم که دنیای خودش رو داره دنیایی که دوست
+                        داشتم بیشتر بشناسمش. ♡
+                    </p>
+                </div>
+            </article>
+
+            <article class="story-card future-card reveal">
+                <div class="story-number">∞</div>
+                <div>
+                    <span class="story-date">THE STORY CONTINUES</span>
+                    <h3>More Pages To Come</h3>
+                    <p>
+                        این داستان هنوز صفحه‌های زیادی برای نوشتن داره.
+                        شاید بهترین قسمت‌های اون هنوز در راه باشن...
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section timeline-section" id="timeline">
+        <div class="section-heading reveal">
+            <p class="eyebrow">CHAPTER 04</p>
+            <h2>Our <span>Timeline</span></h2>
+            <p>Every second is another page in our story.</p>
+        </div>
+
+        <div class="counter-box reveal">
+            <p>TIME SINCE WE MET</p>
+            <div class="counter-number" id="daysCounter">0</div>
+            <span>Days</span>
+
+            <div class="time-counter">
+                <div><strong id="hours">00</strong><small>Hours</small></div>
+                <div><strong id="minutes">00</strong><small>Minutes</small></div>
+                <div><strong id="seconds">00</strong><small>Seconds</small></div>
+            </div>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-line"></div>
+
+            <div class="timeline-item left reveal">
+                <div class="timeline-dot">♡</div>
+                <div class="timeline-card">
+                    <span>12 OCT 2026</span>
+                    <h3>The First Chapter</h3>
+                    <p>The day our story began.</p>
+                    <button class="memory-button">Read memory +</button>
+                    <p class="memory-detail">
+                        یک آشنایی ساده که شروع یک داستان خاص شد. ♡
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item right reveal">
+                <div class="timeline-dot">✧</div>
+                <div class="timeline-card">
+                    <span>OUR FIRST TALKS</span>
+                    <h3>Little Conversations</h3>
+                    <p>Getting to know each other's world.</p>
+                    <button class="memory-button">Read memory +</button>
+                    <p class="memory-detail">
+                        حرف‌های ساده درباره علایق، سلیقه‌ها و دنیای همدیگه.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item left reveal">
+                <div class="timeline-dot">♡</div>
+                <div class="timeline-card">
+                    <span>EVERY DAY</span>
+                    <h3>More To Discover</h3>
+                    <p>A story with many more pages.</p>
+                    <button class="memory-button">Read memory +</button>
+                    <p class="memory-detail">
+                        هنوز کلی خاطره و اتفاق قشنگ برای ساختن وجود داره.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section class="section letter-section" id="letter">
+        <div class="section-heading reveal">
+            <p class="eyebrow">CHAPTER 05</p>
+            <h2>A Little <span>Letter</span></h2>
+            <p>There are things that deserve their own words.</p>
+        </div>
+
+        <div class="letter-container reveal">
+            <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open or close the letter">
+                <div class="envelope-back"></div>
+                <div class="letter-paper">
+                    <span class="letter-heart">♡</span>
+                    <h3>Dear Elena,</h3>
+                    <p>
+                        نمی‌دونم چطور می‌شه تمام حس خوبم نسبت به تو رو
+                        توی چند خط جا داد؛ اما می‌خوام بدونی که آشنایی
+                        با تو یکی از اتفاق‌های خاص زندگی من بوده.
+                    </p>
+                    <p>
+                        دوست دارم همیشه خودت باشی به رؤیا‌هات برسی
+                        بخندی و روزهای قشنگی پیش روت داشته باشی.
+                        امیدوارم این سایت هر وقت دیدیش یادآور این باشه
+                        که یک نفر برای خاص بودن دنیای تو وقت گذاشته.
+                    </p>
+                    <p class="letter-end">With love, always ♡</p>
+                </div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+                <div class="envelope-seal">♡</div>
+            </div>
+
+            <button class="main-button" id="openLetter">
+                Open My Letter ♡
+            </button>
+            <p class="letter-hint">Click the envelope to open it.</p>
+        </div>
+    </section>
+
+    <!-- MUSIC ROOM -->
+    <section class="section music-section" id="music">
+        <div class="section-heading reveal">
+            <p class="eyebrow">CHAPTER 06</p>
+            <h2>Music <span>Room</span></h2>
+            <p>A little melody for your little world.</p>
+        </div>
+
+        <div class="music-player reveal">
+            <div class="vinyl">
+                <div class="vinyl-center">♡</div>
+            </div>
+
+            <p class="music-label">A SONG FOR ELENA</p>
+            <h3>Our Little Melody</h3>
+            <p class="music-subtitle">A special song, just for you.</p>
+
+            <audio id="mainAudio" src="assets/music/main-music.mp3" preload="metadata"></audio>
+
+            <div class="music-controls">
+                <button id="playMusic" aria-label="Play music">▶</button>
+                <button id="pauseMusic" aria-label="Pause music">Ⅱ</button>
+            </div>
+
+            <p class="music-status" id="musicStatus">Press play to start the melody.</p>
+        </div>
+    </section>
+
+    <!-- A SKY FULL OF WISHES -->
+    <section class="section wishes-section" id="wishes">
+        <div class="constellation-layer" aria-hidden="true"></div>
+        <div class="section-heading reveal">
+            <p class="eyebrow">THE LAST CHAPTER</p>
+            <h2>A Sky Full <span>of Wishes</span></h2>
+            <p>Some wishes are too beautiful to keep to ourselves.</p>
+        </div>
+
+        <div class="wish-intro reveal">
+            <span class="wish-orbit">✦</span>
+            <p>Choose a star. There's a little wish waiting for you.</p>
+        </div>
+
+        <div class="wish-sky reveal" id="wishSky" aria-label="Interactive night sky">
+            <button class="wish-star star-one" data-wish="امیدوارم همیشه برای رؤیاهایی که توی قلبت داری، فرصت و شجاعت پیدا کنی.">✦</button>
+            <button class="wish-star star-two" data-wish="امیدوارم روزهای پیش روت پر از اتفاق‌های خوب و آدم‌های مهربون باشن.">✧</button>
+            <button class="wish-star star-three" data-wish="هیچ‌وقت درخشش و خاص بودن دنیای خودت رو فراموش نکن.">✦</button>
+            <button class="wish-star star-four" data-wish="امیدوارم همیشه دلیلی برای لبخند زدن داشته باشی.">✧</button>
+            <button class="wish-star star-five" data-wish="بهترین‌ها رو برای مسیر و آرزوهای قشنگت می‌خوام.">✦</button>
+            <div class="wish-constellation" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="wish-center">
+                <span class="wish-moon">☾</span>
+                <p>ELENA</p>
+                <small>KEEP YOUR LIGHT</small>
+            </div>
+        </div>
+
+        <div class="wish-message" id="wishMessage" aria-live="polite">
+            <span>✧</span>
+            <p>روی یکی از ستاره‌ها کلیک کن تا آرزوش رو ببینی.</p>
+        </div>
+
+        <div class="closing-note reveal">
+            <p class="closing-kicker">AND THE STORY GOES ON</p>
+            <h3>To be continued<span>...</span></h3>
+            <p>این پایان قصه نیست؛ فقط پایان این صفحه از داستانه. ♡</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-heart">♡</div>
+    <h2>Made for Elena</h2>
+    <p>A little world, a little magic, a lot of memories.</p>
+    <small>© 2026 — Rapunzel Project - Created By Pouya Moghimi:)</small>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
